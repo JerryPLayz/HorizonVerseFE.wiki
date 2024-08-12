@@ -3,7 +3,21 @@ A System is defined as a collection of Bodies - a class prototype. Bodies may be
 In the present model of the Database, no restriction on which kind of bodies may be the parent of other bodies - as that is an application rule.
 Functionally, there is **planned** to be four or five types of bodies (which all uniquely) subclass, defining additional features and behaviours.
 
-# Types of Bodies
+# Systems Are Composed of Bodies
+A System has an ordered collection of Bodies, representing all **static** elements of the system (for clarity, wormhole generators and the like are **NOT** classified as static entities). 
+A body has a series of pre-defined attributes which are shared between all Types of Bodies (expanded below; field names are shown for clarity):
+* Unique Primary Key (`RowID` [integer])
+* ID of the System in which the Body resides (`SystemID_FK` [text])
+* System-unique name of the Body (`Name` [text])
+* RowID of the **Parent** Body to which this Body is a **Child of** (`ParentBody_RowID_FK` [integer])
+* Distance in arbitrary units; for the sake of drawing the map (`Distance` [real])
+* The 'Angle' from Virtual North (up) in the System Map, defines the offset along an orbit line (`Angle` [real])
+* A text description of the object in a cartographic sense. (`Description` [text])
+* A boolean representing whether this body should draw orbit lines (circular) around the Parent Body to which it 'orbits'. (`DrawOrbitLines` [integer/constrained bool range(0,1)])
+* `BodyType_FK`
+
+
+## Types of Bodies
 A Body can be one of the following sub-types:
 - **VOID**
   - Default; not intended for production; instead acting as a failsafe in the case of an integrity violation; does not define any additional parameters.
