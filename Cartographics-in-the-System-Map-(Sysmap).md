@@ -1,0 +1,52 @@
+# Overview
+A System is defined as a collection of Bodies - a class prototype. Bodies may be the children of other bodies.
+In the present model of the Database, no restriction on which kind of bodies may be the parent of other bodies - as that is an application rule.
+Functionally, there is **planned** to be four or five types of bodies (which all uniquely) subclass, defining additional features and behaviours.
+
+# Types of Bodies
+A Body can be one of the following sub-types:
+- **VOID**
+  - Default; not intended for production; instead acting as a failsafe in the case of an integrity violation; does not define any additional parameters.
+- **Star**
+  - Defines the key properties of a star, including:
+    - Temperature (RGB and Kelvin),
+    - Mass (in ratio with the Solar Mass of the Sun; 1=Mass of the Sun),
+    - Radius (in ratio with the Solar Radius of the Sun; 1=Radius of the Sun),
+    - Star Class (one of \[M,K,G,F,A,B,O...\], which defines the archetype and limits of the above temperature, mass and radius; as well as the proportion in the milky-way for auto-generation purposes.)
+  - (*) Note that Star Class can be extended to reflect more specialized types of stellar pheneomena- as it is another table.
+- **Planet**
+  - Define the key properties of a planet (of any size, including dwarf)
+    - d
+- **Asteroid Belt**
+  - Defines the key properties of an Asteroid belt.
+  - Due to its unique state as a circular belt of asteroids (simplified from eccentric-) its anchor is always at the midpoint of the circle.
+  - This means that angle does not matter to an asteroid belt, instead only distance (the radius of the circle) is material.
+  - The properties of an asteroid belt can be summarised as:
+    - Composition; and
+    - 
+- **Trojan Belt**
+
+
+# System Hierarchy
+A system can be represented as a hierarchy of objects, starting at top-level bodies, and progressing to children bodies in a linear manner. This can be best represented as the following outline:
+```
+System XYZ
+|
+| -> Star 1 (systemid=System XYZ, parent=NULL, sub-type=Star, ...)
+|     | -> Mercury      (*,                   parent=Star 1, sub-type=Planet, ...)
+|     | -> Venus        (*,                   parent=Star 1, sub-type=Planet, ...)
+|     | -> Earth        (*,                   parent=Star 1, sub-type=Planet, ...)
+|           | -> Luna   (*,                   parent=Earth,  sub-type=Planet, ...)
+|     | -> Mars         (*,                   parent=Star 1, sub-type=Planet, ...)
+|           | -> Pheibos(*,                   parent=Mars,   sub-type=Planet, ...)
+|              ...
+|  
+|
+| -> Star 2             (systemid=System XYZ, parent=NULL,   sub-type=Star,   ...)
+|     | -> Saturn       (*,                   parent=Star 2, sub-type=Planet, ...)
+|           | -> Europa (*,                   parent=Saturn, sub-type=Planet, ...)
+|     | -> Jupiter      (*,                   parent=Star 2, sub-type=Planet, ...)
+| -> Nemesis            (systemid=System XYZ, parent=NULL,   sub-type=Planet, ...)
+```
+- Stars '*' shown above represent that the element in that position is identical to the object it is parented to.
+- It should also be noted that this is for illustrative purposes only, and does not reflect the true parameters or scope of the data model.
