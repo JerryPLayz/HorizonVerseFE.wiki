@@ -72,3 +72,4 @@ Do note however, this does not mean that the Mapping ability will ensure complet
 * [Stellar Classification, Wikipedia](https://en.wikipedia.org/wiki/Stellar_classification) (as a simplified source)
 * [A Mass Classification for both Solar and Extrasolar Planets](https://web.archive.org/web/20120125004454/http://phl.upr.edu/library/notes/amassclassificationforbothsolarandextrasolarplanets)
 * [Exoplanet Classiﬁcation with Data Mining](https://www.researchgate.net/publication/315058505_Exoplanet_Classification_with_Data_Mining)
+* [The IAU Working Definition of an Exoplanet](https://arxiv.org/pdf/2203.09520)
