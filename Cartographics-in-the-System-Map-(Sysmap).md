@@ -64,3 +64,11 @@ System XYZ
 ```
 - Stars '*' shown above represent that the element in that position is identical to the object it is parented to.
 - It should also be noted that this is for illustrative purposes only, and does not reflect the true parameters or scope of the data model.
+
+
+# References / Sources
+In the process of developing this schema, several scientific sources were referenced for accuracy.
+Do note however, this does not mean that the Mapping ability will ensure complete consistency with real-life principles (as that would stifle the creative element of this pursuit). In this way, where applicable, the following sources guided development to ensure an element of realism exists for the purpose of immersion:
+* [Stellar Classification, Wikipedia](https://en.wikipedia.org/wiki/Stellar_classification) (as a simplified source)
+* [A Mass Classification for both Solar and Extrasolar Planets](https://web.archive.org/web/20120125004454/http://phl.upr.edu/library/notes/amassclassificationforbothsolarandextrasolarplanets)
+* [Exoplanet Classiﬁcation with Data Mining](https://www.researchgate.net/publication/315058505_Exoplanet_Classification_with_Data_Mining)
