@@ -14,7 +14,7 @@ A body has a series of pre-defined attributes which are shared between all Types
 * The 'Angle' from Virtual North (up) in the System Map, defines the offset along an orbit line (`Angle` [real])
 * A text description of the object in a cartographic sense. (`Description` [text])
 * A boolean representing whether this body should draw orbit lines (circular) around the Parent Body to which it 'orbits'. (`DrawOrbitLines` [integer/constrained bool range(0,1)])
-* `BodyType_FK`
+* A foreign key representing the class of object to be loaded. This is an enum for integrity reasons, and highlights to resolvers server-side which sub-type table to draw from. (`BodyType_FK` [text])
 
 
 ## Types of Bodies
